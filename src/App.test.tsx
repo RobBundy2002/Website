@@ -15,14 +15,14 @@ function renderRoute(route = '/') {
 }
 
 describe('portfolio routes', () => {
-  it('renders the homepage and exactly four selected work cards', async () => {
+  it('renders the homepage and exactly five selected work cards', async () => {
     renderRoute('/');
     expect(screen.getByRole('heading', { name: 'Rob Bundy' })).toBeInTheDocument();
     expect(screen.getByText(/backend systems/i)).toBeInTheDocument();
     for (const project of featuredProjects) {
       expect(await screen.findByRole('link', { name: new RegExp(project.title, 'i') })).toBeInTheDocument();
     }
-    expect(featuredProjects).toHaveLength(4);
+    expect(featuredProjects).toHaveLength(5);
   });
 
   it('renders the projects page with all previous projects preserved', () => {
