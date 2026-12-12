@@ -70,6 +70,20 @@ export const projects: Project[] = [
     status: 'Live publication with member and admin tools'
   },
   {
+    slug: 'glucoinsight',
+    title: 'GlucoInsight',
+    subtitle: 'CGM Analytics & FHIR Sharing',
+    category: 'Healthcare Data / Full-Stack Product Engineering',
+    summary:
+      'A team-built diabetes data platform that turns continuous glucose readings into patient and clinician views, configurable alerts, and standards-based FHIR sharing.',
+    technologies: ['Next.js', 'React', 'Python', 'FastAPI', 'HAPI FHIR R4', 'PostgreSQL', 'Docker Compose', 'Railway'],
+    image: '/Website/assets/projects/glucoinsight/patient-charts.png',
+    imageAlt: 'GlucoInsight glucose dashboard with range summaries and glucose, insulin, and carbohydrate charts',
+    tier: 'featured',
+    route: '/projects/glucoinsight',
+    status: 'Multi-service application with local Docker and Railway deployment workflows'
+  },
+  {
     slug: 'resumegpt',
     title: 'ResumeGPT',
     subtitle: 'Privacy-First Resume Match Analyzer',

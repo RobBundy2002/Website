@@ -13,6 +13,7 @@ const NorthstarPage = lazy(() => import('./pages/projects/NorthstarPage'));
 const CareerBoardPage = lazy(() => import('./pages/projects/CareerBoardPage'));
 const UJLPPage = lazy(() => import('./pages/projects/UJLPPage'));
 const ResumeGPTPage = lazy(() => import('./pages/projects/ResumeGPTPage'));
+const GlucoInsightPage = lazy(() => import('./pages/projects/GlucoInsightPage'));
 
 export default function App() {
   return (
@@ -24,6 +25,7 @@ export default function App() {
           <Route path="projects/northstar" element={<NorthstarPage />} />
           <Route path="projects/careerboard" element={<CareerBoardPage />} />
           <Route path="projects/ujlp" element={<UJLPPage />} />
+          <Route path="projects/glucoinsight" element={<GlucoInsightPage />} />
           <Route path="projects/resumegpt" element={<ResumeGPTPage />} />
           <Route path="projects/:slug" element={<ProjectRoutePage />} />
           <Route path="experience" element={<ExperiencePage />} />
